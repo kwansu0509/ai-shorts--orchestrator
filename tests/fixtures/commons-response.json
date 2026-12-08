@@ -1,0 +1,35 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "pages": {
+      "101": {
+        "pageid": 101, "ns": 6, "title": "File:Mozart - Requiem - Lacrimosa.ogg",
+        "imageinfo": [{
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Mozart_-_Requiem_-_Lacrimosa.ogg",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Mozart_-_Requiem_-_Lacrimosa.ogg",
+          "mime": "application/ogg",
+          "extmetadata": {
+            "LicenseShortName": { "value": "Public domain" },
+            "LicenseUrl": { "value": "" },
+            "Artist": { "value": "<a href=\"//x\">Some Choir</a> &amp; Orchestra" },
+            "DateTimeOriginal": { "value": "1950" },
+            "ImageDescription": { "value": "<p>Lacrimosa from the <b>Requiem</b></p>" }
+          }
+        }]
+      },
+      "102": {
+        "pageid": 102, "ns": 6, "title": "File:Lacrimosa SA.ogg",
+        "imageinfo": [{
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Lacrimosa_SA.ogg",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lacrimosa_SA.ogg",
+          "mime": "application/ogg",
+          "extmetadata": {
+            "LicenseShortName": { "value": "CC BY-SA 4.0" },
+            "LicenseUrl": { "value": "https://creativecommons.org/licenses/by-sa/4.0" },
+            "Artist": { "value": "Another Choir" }
+          }
+        }]
+      }
+    }
+  }
+}

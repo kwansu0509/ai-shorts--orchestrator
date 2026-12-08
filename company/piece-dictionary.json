@@ -1,0 +1,987 @@
+{
+ "note": "경쟁 채널 영상 제목에서 곡을 알아보는 사전. keywords 중 하나가 제목에 있으면 그 곡으로 본다(여러 곡이 맞으면 더 긴 열쇳말 우선). weak_keywords는 흔한 낱말이라 composer_ko(작곡가 이름)도 제목에 같이 있을 때만 인정한다. 저작권은 여기서 보증하지 않는다 — 녹음마다 library-fill이 라이선스를 다시 확인한다. blocked는 작곡가 저작권이 남아 쓰지 않는 곡.",
+ "pieces": [
+  {
+   "ko": "베토벤 엘리제를 위하여",
+   "composer": "Ludwig van Beethoven",
+   "title": "Für Elise",
+   "query": "Beethoven Für Elise",
+   "vocal": false,
+   "keywords": [
+    "엘리제"
+   ]
+  },
+  {
+   "ko": "비발디 사계 겨울",
+   "composer": "Antonio Vivaldi",
+   "title": "The Four Seasons Winter",
+   "query": "Vivaldi Winter Four Seasons",
+   "vocal": false,
+   "keywords": [
+    "사계 겨울",
+    "비발디 겨울",
+    "겨울 1악장",
+    "겨울 3악장"
+   ]
+  },
+  {
+   "ko": "파헬벨 캐논",
+   "composer": "Johann Pachelbel",
+   "title": "Canon in D",
+   "query": "Pachelbel Canon",
+   "vocal": false,
+   "keywords": [
+    "캐논"
+   ]
+  },
+  {
+   "ko": "하이든 교향곡 94번 놀람",
+   "composer": "Joseph Haydn",
+   "title": "Symphony No. 94 Surprise",
+   "query": "Haydn Symphony 94 Surprise",
+   "vocal": false,
+   "keywords": [
+    "놀람 교향곡"
+   ],
+   "composer_ko": [
+    "하이든"
+   ],
+   "weak_keywords": [
+    "놀람",
+    "교향곡 94번"
+   ]
+  },
+  {
+   "ko": "베토벤 교향곡 5번 운명",
+   "composer": "Ludwig van Beethoven",
+   "title": "Symphony No. 5",
+   "query": "Beethoven Symphony 5",
+   "vocal": false,
+   "keywords": [
+    "운명 교향곡"
+   ],
+   "composer_ko": [
+    "베토벤"
+   ],
+   "weak_keywords": [
+    "운명",
+    "교향곡 5번"
+   ]
+  },
+  {
+   "ko": "쇼팽 녹턴 2번",
+   "composer": "Frédéric Chopin",
+   "title": "Nocturne Op. 9 No. 2",
+   "query": "Chopin Nocturne Op. 9 No. 2",
+   "vocal": false,
+   "keywords": [
+    "녹턴"
+   ]
+  },
+  {
+   "ko": "드뷔시 달빛",
+   "composer": "Claude Debussy",
+   "title": "Clair de lune",
+   "query": "Debussy Clair de lune",
+   "vocal": false,
+   "keywords": [
+    "달빛"
+   ]
+  },
+  {
+   "ko": "그리그 산왕의 궁전에서",
+   "composer": "Edvard Grieg",
+   "title": "In the Hall of the Mountain King",
+   "query": "Grieg In the Hall of the Mountain King",
+   "vocal": false,
+   "keywords": [
+    "산왕"
+   ]
+  },
+  {
+   "ko": "바흐 토카타와 푸가 d단조",
+   "composer": "Johann Sebastian Bach",
+   "title": "Toccata and Fugue in D minor BWV 565",
+   "query": "Bach Toccata and Fugue in D minor BWV 565",
+   "vocal": false,
+   "keywords": [
+    "토카타"
+   ]
+  },
+  {
+   "ko": "로시니 윌리엄 텔 서곡",
+   "composer": "Gioachino Rossini",
+   "title": "William Tell Overture",
+   "query": "Rossini William Tell Overture",
+   "vocal": false,
+   "keywords": [
+    "윌리엄 텔"
+   ]
+  },
+  {
+   "ko": "생상스 백조",
+   "composer": "Camille Saint-Saëns",
+   "title": "The Swan (Le cygne)",
+   "query": "Saint-Saëns The Swan Le cygne",
+   "vocal": false,
+   "keywords": [
+    "백조"
+   ]
+  },
+  {
+   "ko": "사티 짐노페디 1번",
+   "composer": "Erik Satie",
+   "title": "Gymnopédie No. 1",
+   "query": "Satie Gymnopedie No. 1",
+   "vocal": false,
+   "keywords": [
+    "짐노페디"
+   ]
+  },
+  {
+   "ko": "차이콥스키 사탕 요정의 춤",
+   "composer": "Pyotr Ilyich Tchaikovsky",
+   "title": "Dance of the Sugar Plum Fairy",
+   "query": "Tchaikovsky Dance of the Sugar Plum Fairy",
+   "vocal": false,
+   "keywords": [
+    "사탕 요정"
+   ]
+  },
+  {
+   "ko": "모차르트 터키 행진곡",
+   "composer": "Wolfgang Amadeus Mozart",
+   "title": "Rondo alla Turca",
+   "query": "Mozart Rondo alla Turca",
+   "vocal": false,
+   "keywords": [
+    "터키 행진곡"
+   ]
+  },
+  {
+   "ko": "브람스 헝가리 무곡 5번",
+   "composer": "Johannes Brahms",
+   "title": "Hungarian Dance No. 5",
+   "query": "Brahms Hungarian Dance No. 5",
+   "vocal": false,
+   "keywords": [
+    "헝가리 무곡"
+   ]
+  },
+  {
+   "ko": "멘델스존 결혼 행진곡",
+   "composer": "Felix Mendelssohn",
+   "title": "Wedding March",
+   "query": "Mendelssohn Wedding March",
+   "vocal": false,
+   "keywords": [
+    "결혼 행진곡"
+   ]
+  },
+  {
+   "ko": "림스키코르사코프 왕벌의 비행",
+   "composer": "Nikolai Rimsky-Korsakov",
+   "title": "Flight of the Bumblebee",
+   "query": "Rimsky-Korsakov Flight of the Bumblebee",
+   "vocal": false,
+   "keywords": [
+    "왕벌"
+   ],
+   "min_sec": 40
+  },
+  {
+   "ko": "라벨 볼레로",
+   "composer": "Maurice Ravel",
+   "title": "Boléro",
+   "query": "Ravel Bolero",
+   "vocal": false,
+   "keywords": [
+    "볼레로"
+   ]
+  },
+  {
+   "ko": "오펜바흐 캉캉",
+   "composer": "Jacques Offenbach",
+   "title": "Can-can (Orpheus in the Underworld)",
+   "query": "Offenbach Orpheus in the Underworld Can-can",
+   "vocal": false,
+   "keywords": [
+    "캉캉",
+    "지옥의 오르페우스"
+   ]
+  },
+  {
+   "ko": "요한 슈트라우스 1세 라데츠키 행진곡",
+   "composer": "Johann Strauss I",
+   "title": "Radetzky March",
+   "query": "Strauss Radetzky March",
+   "vocal": false,
+   "keywords": [
+    "라데츠키"
+   ]
+  },
+  {
+   "ko": "비발디 사계 봄",
+   "composer": "Antonio Vivaldi",
+   "title": "The Four Seasons Spring",
+   "query": "Vivaldi Spring Four Seasons",
+   "vocal": false,
+   "keywords": [
+    "사계 봄",
+    "비발디 봄",
+    "봄 1악장"
+   ]
+  },
+  {
+   "ko": "모차르트 아이네 클라이네 나흐트무지크",
+   "composer": "Wolfgang Amadeus Mozart",
+   "title": "Eine kleine Nachtmusik",
+   "query": "Mozart Eine kleine Nachtmusik",
+   "vocal": false,
+   "keywords": [
+    "아이네 클라이네",
+    "나흐트무지크"
+   ]
+  },
+  {
+   "ko": "베토벤 월광 소나타",
+   "composer": "Ludwig van Beethoven",
+   "title": "Piano Sonata No. 14 Moonlight",
+   "query": "Beethoven Moonlight Sonata",
+   "vocal": false,
+   "keywords": [
+    "월광"
+   ]
+  },
+  {
+   "ko": "리스트 라 캄파넬라",
+   "composer": "Franz Liszt",
+   "title": "La Campanella",
+   "query": "Liszt La Campanella",
+   "vocal": false,
+   "keywords": [
+    "캄파넬라"
+   ]
+  },
+  {
+   "ko": "바흐 G선상의 아리아",
+   "composer": "Johann Sebastian Bach",
+   "title": "Air on the G String",
+   "query": "Bach Air on the G String",
+   "vocal": false,
+   "keywords": [
+    "g선상"
+   ]
+  },
+  {
+   "ko": "바흐 무반주 첼로 모음곡 1번 프렐류드",
+   "composer": "Johann Sebastian Bach",
+   "title": "Cello Suite No. 1 Prelude",
+   "query": "Bach Cello Suite No. 1 Prelude",
+   "vocal": false,
+   "keywords": [
+    "무반주 첼로",
+    "첼로 모음곡"
+   ]
+  },
+  {
+   "ko": "바흐 골드베르크 변주곡 아리아",
+   "composer": "Johann Sebastian Bach",
+   "title": "Goldberg Variations Aria",
+   "query": "Bach Goldberg Variations Aria",
+   "vocal": false,
+   "keywords": [
+    "골드베르크"
+   ]
+  },
+  {
+   "ko": "바흐 브란덴부르크 협주곡 3번",
+   "composer": "Johann Sebastian Bach",
+   "title": "Brandenburg Concerto No. 3",
+   "query": "Bach Brandenburg Concerto No. 3",
+   "vocal": false,
+   "keywords": [
+    "브란덴부르크"
+   ]
+  },
+  {
+   "ko": "베토벤 합창 교향곡 환희의 송가",
+   "composer": "Ludwig van Beethoven",
+   "title": "Symphony No. 9 Ode to Joy",
+   "query": "Beethoven Symphony 9 Ode to Joy",
+   "vocal": true,
+   "keywords": [
+    "환희의 송가",
+    "합창 교향곡"
+   ],
+   "composer_ko": [
+    "베토벤"
+   ],
+   "weak_keywords": [
+    "교향곡 9번",
+    "합창"
+   ]
+  },
+  {
+   "ko": "베토벤 비창 소나타 2악장",
+   "composer": "Ludwig van Beethoven",
+   "title": "Piano Sonata No. 8 Pathétique",
+   "query": "Beethoven Pathetique Sonata",
+   "vocal": false,
+   "keywords": [
+    "비창 소나타"
+   ]
+  },
+  {
+   "ko": "베토벤 교향곡 7번 2악장",
+   "composer": "Ludwig van Beethoven",
+   "title": "Symphony No. 7 Allegretto",
+   "query": "Beethoven Symphony 7 Allegretto",
+   "vocal": false,
+   "keywords": [
+    "베토벤 교향곡 7번"
+   ],
+   "composer_ko": [
+    "베토벤"
+   ],
+   "weak_keywords": [
+    "교향곡 7번",
+    "7번 2악장"
+   ]
+  },
+  {
+   "ko": "베토벤 황제 협주곡",
+   "composer": "Ludwig van Beethoven",
+   "title": "Piano Concerto No. 5 Emperor",
+   "query": "Beethoven Piano Concerto 5 Emperor",
+   "vocal": false,
+   "keywords": [
+    "황제 협주곡"
+   ]
+  },
+  {
+   "ko": "모차르트 밤의 여왕 아리아",
+   "composer": "Wolfgang Amadeus Mozart",
+   "title": "The Magic Flute – Queen of the Night aria",
+   "query": "Mozart Queen of the Night aria",
+   "vocal": true,
+   "keywords": [
+    "밤의 여왕"
+   ]
+  },
+  {
+   "ko": "모차르트 레퀴엠 라크리모사",
+   "composer": "Wolfgang Amadeus Mozart",
+   "title": "Requiem – Lacrimosa",
+   "query": "Mozart Requiem Lacrimosa",
+   "vocal": true,
+   "keywords": [
+    "라크리모사"
+   ],
+   "composer_ko": [
+    "모차르트"
+   ],
+   "weak_keywords": [
+    "레퀴엠"
+   ]
+  },
+  {
+   "ko": "모차르트 교향곡 40번",
+   "composer": "Wolfgang Amadeus Mozart",
+   "title": "Symphony No. 40",
+   "query": "Mozart Symphony 40",
+   "vocal": false,
+   "keywords": [
+    "모차르트 교향곡 40번"
+   ],
+   "composer_ko": [
+    "모차르트"
+   ],
+   "weak_keywords": [
+    "교향곡 40번",
+    "40번"
+   ]
+  },
+  {
+   "ko": "모차르트 교향곡 25번",
+   "composer": "Wolfgang Amadeus Mozart",
+   "title": "Symphony No. 25",
+   "query": "Mozart Symphony 25",
+   "vocal": false,
+   "keywords": [
+    "모차르트 교향곡 25번"
+   ],
+   "composer_ko": [
+    "모차르트"
+   ],
+   "weak_keywords": [
+    "교향곡 25번",
+    "25번"
+   ]
+  },
+  {
+   "ko": "헨델 메시아 할렐루야",
+   "composer": "George Frideric Handel",
+   "title": "Messiah – Hallelujah",
+   "query": "Handel Messiah Hallelujah",
+   "vocal": true,
+   "keywords": [
+    "할렐루야"
+   ]
+  },
+  {
+   "ko": "헨델 사라방드",
+   "composer": "George Frideric Handel",
+   "title": "Sarabande in D minor",
+   "query": "Handel Sarabande",
+   "vocal": false,
+   "keywords": [
+    "사라방드"
+   ]
+  },
+  {
+   "ko": "슈베르트 마왕",
+   "composer": "Franz Schubert",
+   "title": "Erlkönig",
+   "query": "Schubert Erlkönig",
+   "vocal": true,
+   "keywords": [
+    "마왕"
+   ]
+  },
+  {
+   "ko": "슈만 트로이메라이",
+   "composer": "Robert Schumann",
+   "title": "Träumerei",
+   "query": "Schumann Träumerei",
+   "vocal": false,
+   "keywords": [
+    "트로이메라이"
+   ]
+  },
+  {
+   "ko": "멘델스존 봄노래",
+   "composer": "Felix Mendelssohn",
+   "title": "Spring Song",
+   "query": "Mendelssohn Spring Song",
+   "vocal": false,
+   "keywords": [
+    "봄노래"
+   ]
+  },
+  {
+   "ko": "쇼팽 즉흥환상곡",
+   "composer": "Frédéric Chopin",
+   "title": "Fantaisie-Impromptu",
+   "query": "Chopin Fantaisie-Impromptu",
+   "vocal": false,
+   "keywords": [
+    "즉흥환상곡",
+    "환상 즉흥곡"
+   ]
+  },
+  {
+   "ko": "쇼팽 강아지 왈츠",
+   "composer": "Frédéric Chopin",
+   "title": "Minute Waltz",
+   "query": "Chopin Minute Waltz",
+   "vocal": false,
+   "keywords": [
+    "강아지 왈츠"
+   ],
+   "min_sec": 40
+  },
+  {
+   "ko": "쇼팽 혁명 에튀드",
+   "composer": "Frédéric Chopin",
+   "title": "Revolutionary Étude",
+   "query": "Chopin Revolutionary Etude",
+   "vocal": false,
+   "keywords": [
+    "혁명 에튀드",
+    "혁명 연습곡"
+   ]
+  },
+  {
+   "ko": "쇼팽 빗방울 전주곡",
+   "composer": "Frédéric Chopin",
+   "title": "Raindrop Prelude",
+   "query": "Chopin Raindrop Prelude",
+   "vocal": false,
+   "keywords": [
+    "빗방울"
+   ]
+  },
+  {
+   "ko": "쇼팽 장송 행진곡",
+   "composer": "Frédéric Chopin",
+   "title": "Funeral March",
+   "query": "Chopin Funeral March",
+   "vocal": false,
+   "keywords": [
+    "장송 행진곡"
+   ]
+  },
+  {
+   "ko": "쇼팽 녹턴 20번",
+   "composer": "Frédéric Chopin",
+   "title": "Nocturne No. 20 in C-sharp minor",
+   "query": "Chopin Nocturne C-sharp minor posthumous",
+   "vocal": false,
+   "keywords": [
+    "녹턴 20번"
+   ]
+  },
+  {
+   "ko": "리스트 사랑의 꿈",
+   "composer": "Franz Liszt",
+   "title": "Liebestraum No. 3",
+   "query": "Liszt Liebestraum No. 3",
+   "vocal": false,
+   "keywords": [
+    "사랑의 꿈"
+   ]
+  },
+  {
+   "ko": "리스트 헝가리 광시곡 2번",
+   "composer": "Franz Liszt",
+   "title": "Hungarian Rhapsody No. 2",
+   "query": "Liszt Hungarian Rhapsody No. 2",
+   "vocal": false,
+   "keywords": [
+    "헝가리 광시곡"
+   ]
+  },
+  {
+   "ko": "파가니니 카프리스 24번",
+   "composer": "Niccolò Paganini",
+   "title": "Caprice No. 24",
+   "query": "Paganini Caprice No. 24",
+   "vocal": false,
+   "keywords": [
+    "카프리스"
+   ]
+  },
+  {
+   "ko": "차이콥스키 백조의 호수",
+   "composer": "Pyotr Ilyich Tchaikovsky",
+   "title": "Swan Lake – Scene",
+   "query": "Tchaikovsky Swan Lake Scene",
+   "vocal": false,
+   "keywords": [
+    "백조의 호수"
+   ]
+  },
+  {
+   "ko": "차이콥스키 꽃의 왈츠",
+   "composer": "Pyotr Ilyich Tchaikovsky",
+   "title": "Waltz of the Flowers",
+   "query": "Tchaikovsky Waltz of the Flowers",
+   "vocal": false,
+   "keywords": [
+    "꽃의 왈츠"
+   ]
+  },
+  {
+   "ko": "차이콥스키 1812년 서곡",
+   "composer": "Pyotr Ilyich Tchaikovsky",
+   "title": "1812 Overture",
+   "query": "Tchaikovsky 1812 Overture",
+   "vocal": false,
+   "keywords": [
+    "1812"
+   ]
+  },
+  {
+   "ko": "요한 슈트라우스 2세 아름답고 푸른 도나우",
+   "composer": "Johann Strauss II",
+   "title": "The Blue Danube",
+   "query": "Strauss Blue Danube",
+   "vocal": false,
+   "keywords": [
+    "푸른 도나우",
+    "도나우"
+   ]
+  },
+  {
+   "ko": "요한 슈트라우스 2세 봄의 소리 왈츠",
+   "composer": "Johann Strauss II",
+   "title": "Voices of Spring",
+   "query": "Strauss Voices of Spring Frühlingsstimmen",
+   "vocal": false,
+   "keywords": [
+    "봄의 소리"
+   ]
+  },
+  {
+   "ko": "엘가 사랑의 인사",
+   "composer": "Edward Elgar",
+   "title": "Salut d'Amour",
+   "query": "Elgar Salut d'Amour",
+   "vocal": false,
+   "keywords": [
+    "사랑의 인사"
+   ]
+  },
+  {
+   "ko": "엘가 위풍당당 행진곡",
+   "composer": "Edward Elgar",
+   "title": "Pomp and Circumstance March No. 1",
+   "query": "Elgar Pomp and Circumstance March No. 1",
+   "vocal": false,
+   "keywords": [
+    "위풍당당"
+   ]
+  },
+  {
+   "ko": "드보르자크 유머레스크",
+   "composer": "Antonín Dvořák",
+   "title": "Humoresque No. 7",
+   "query": "Dvořák Humoresque No. 7",
+   "vocal": false,
+   "keywords": [
+    "유머레스크"
+   ]
+  },
+  {
+   "ko": "드보르자크 신세계 교향곡",
+   "composer": "Antonín Dvořák",
+   "title": "Symphony No. 9 From the New World",
+   "query": "Dvořák Symphony 9 New World",
+   "vocal": false,
+   "keywords": [
+    "신세계"
+   ]
+  },
+  {
+   "ko": "비제 카르멘 서곡",
+   "composer": "Georges Bizet",
+   "title": "Carmen Prelude",
+   "query": "Bizet Carmen Prelude Overture",
+   "vocal": false,
+   "keywords": [
+    "카르멘 서곡",
+    "투우사의 노래"
+   ],
+   "composer_ko": [
+    "비제"
+   ],
+   "weak_keywords": [
+    "카르멘"
+   ]
+  },
+  {
+   "ko": "비제 카르멘 하바네라",
+   "composer": "Georges Bizet",
+   "title": "Carmen – Habanera",
+   "query": "Bizet Carmen Habanera",
+   "vocal": true,
+   "keywords": [
+    "하바네라"
+   ]
+  },
+  {
+   "ko": "베르디 여자의 마음",
+   "composer": "Giuseppe Verdi",
+   "title": "Rigoletto – La donna è mobile",
+   "query": "Verdi La donna è mobile",
+   "vocal": true,
+   "keywords": [
+    "여자의 마음"
+   ]
+  },
+  {
+   "ko": "베르디 축배의 노래",
+   "composer": "Giuseppe Verdi",
+   "title": "La traviata – Brindisi",
+   "query": "Verdi La traviata Brindisi",
+   "vocal": true,
+   "keywords": [
+    "축배의 노래"
+   ]
+  },
+  {
+   "ko": "바그너 발퀴레의 기행",
+   "composer": "Richard Wagner",
+   "title": "Ride of the Valkyries",
+   "query": "Wagner Ride of the Valkyries",
+   "vocal": false,
+   "keywords": [
+    "발퀴레"
+   ]
+  },
+  {
+   "ko": "로시니 세비야의 이발사 서곡",
+   "composer": "Gioachino Rossini",
+   "title": "The Barber of Seville Overture",
+   "query": "Rossini Barber of Seville Overture",
+   "vocal": false,
+   "keywords": [
+    "세비야의 이발사"
+   ]
+  },
+  {
+   "ko": "무소륵스키 전람회의 그림",
+   "composer": "Modest Mussorgsky",
+   "title": "Pictures at an Exhibition",
+   "query": "Mussorgsky Pictures at an Exhibition",
+   "vocal": false,
+   "keywords": [
+    "전람회의 그림"
+   ]
+  },
+  {
+   "ko": "무소륵스키 민둥산의 하룻밤",
+   "composer": "Modest Mussorgsky",
+   "title": "Night on Bald Mountain",
+   "query": "Mussorgsky Night on Bald Mountain",
+   "vocal": false,
+   "keywords": [
+    "민둥산"
+   ]
+  },
+  {
+   "ko": "생상스 죽음의 무도",
+   "composer": "Camille Saint-Saëns",
+   "title": "Danse macabre",
+   "query": "Saint-Saëns Danse macabre",
+   "vocal": false,
+   "keywords": [
+    "죽음의 무도"
+   ]
+  },
+  {
+   "ko": "뒤카 마법사의 제자",
+   "composer": "Paul Dukas",
+   "title": "The Sorcerer's Apprentice",
+   "query": "Dukas Sorcerer's Apprentice",
+   "vocal": false,
+   "keywords": [
+    "마법사의 제자"
+   ]
+  },
+  {
+   "ko": "그리그 아침의 기분",
+   "composer": "Edvard Grieg",
+   "title": "Morning Mood",
+   "query": "Grieg Morning Mood Peer Gynt",
+   "vocal": false,
+   "keywords": [
+    "아침의 기분",
+    "아침 기분"
+   ]
+  },
+  {
+   "ko": "드뷔시 아라베스크 1번",
+   "composer": "Claude Debussy",
+   "title": "Arabesque No. 1",
+   "query": "Debussy Arabesque No. 1",
+   "vocal": false,
+   "keywords": [
+    "아라베스크"
+   ]
+  },
+  {
+   "ko": "드뷔시 아마빛 머리의 소녀",
+   "composer": "Claude Debussy",
+   "title": "La fille aux cheveux de lin",
+   "query": "Debussy La fille aux cheveux de lin",
+   "vocal": false,
+   "keywords": [
+    "아마빛"
+   ]
+  },
+  {
+   "ko": "사티 그노시엔느 1번",
+   "composer": "Erik Satie",
+   "title": "Gnossienne No. 1",
+   "query": "Satie Gnossienne No. 1",
+   "vocal": false,
+   "keywords": [
+    "그노시엔느"
+   ]
+  },
+  {
+   "ko": "비발디 사계 여름",
+   "composer": "Antonio Vivaldi",
+   "title": "The Four Seasons Summer",
+   "query": "Vivaldi Summer Four Seasons",
+   "vocal": false,
+   "keywords": [
+    "사계 여름",
+    "비발디 여름",
+    "여름 3악장"
+   ]
+  },
+  {
+   "ko": "홀스트 행성 목성",
+   "composer": "Gustav Holst",
+   "title": "The Planets – Jupiter",
+   "query": "Holst Planets Jupiter",
+   "vocal": false,
+   "keywords": [
+    "홀스트 목성"
+   ],
+   "composer_ko": [
+    "홀스트"
+   ],
+   "weak_keywords": [
+    "목성",
+    "행성"
+   ]
+  },
+  {
+   "ko": "라벨 죽은 왕녀를 위한 파반느",
+   "composer": "Maurice Ravel",
+   "title": "Pavane pour une infante défunte",
+   "query": "Ravel Pavane pour une infante défunte",
+   "vocal": false,
+   "keywords": [
+    "죽은 왕녀"
+   ]
+  },
+  {
+   "ko": "포레 시실리엔느",
+   "composer": "Gabriel Fauré",
+   "title": "Sicilienne",
+   "query": "Fauré Sicilienne",
+   "vocal": false,
+   "keywords": [
+    "시실리엔느"
+   ]
+  },
+  {
+   "ko": "마스네 타이스의 명상곡",
+   "composer": "Jules Massenet",
+   "title": "Méditation from Thaïs",
+   "query": "Massenet Meditation Thais",
+   "vocal": false,
+   "keywords": [
+    "타이스"
+   ]
+  },
+  {
+   "ko": "사라사테 치고이너바이젠",
+   "composer": "Pablo de Sarasate",
+   "title": "Zigeunerweisen",
+   "query": "Sarasate Zigeunerweisen",
+   "vocal": false,
+   "keywords": [
+    "치고이너바이젠",
+    "지고이네르바이젠",
+    "찌고이네르바이젠"
+   ]
+  },
+  {
+   "ko": "몬티 차르다시",
+   "composer": "Vittorio Monti",
+   "title": "Csárdás",
+   "query": "Monti Csardas",
+   "vocal": false,
+   "keywords": [
+    "차르다시"
+   ]
+  },
+  {
+   "ko": "바다르체프스카 소녀의 기도",
+   "composer": "Tekla Bądarzewska",
+   "title": "A Maiden's Prayer",
+   "query": "Badarzewska Maiden's Prayer",
+   "vocal": false,
+   "keywords": [
+    "소녀의 기도"
+   ]
+  },
+  {
+   "ko": "보케리니 미뉴에트",
+   "composer": "Luigi Boccherini",
+   "title": "Minuet (String Quintet in E)",
+   "query": "Boccherini Minuet",
+   "vocal": false,
+   "keywords": [
+    "보케리니 미뉴에트"
+   ],
+   "composer_ko": [
+    "보케리니"
+   ],
+   "weak_keywords": [
+    "미뉴에트"
+   ]
+  }
+ ],
+ "blocked": [
+  {
+   "ko": "하차투리안 칼의 춤",
+   "keywords": [
+    "칼의 춤",
+    "하차투리안"
+   ],
+   "composers": [
+    "Khachaturian"
+   ],
+   "reason": "작곡가가 1978년에 세상을 떠나 저작권이 남아 있음"
+  },
+  {
+   "ko": "쇼스타코비치",
+   "keywords": [
+    "쇼스타코비치"
+   ],
+   "composers": [
+    "Shostakovich"
+   ],
+   "reason": "작곡가가 1975년에 세상을 떠나 저작권이 남아 있음"
+  },
+  {
+   "ko": "알비노니 아다지오",
+   "keywords": [
+    "알비노니 아다지오",
+    "알비노니의 아다지오"
+   ],
+   "composers": [
+    "Giazotto"
+   ],
+   "reason": "실제 작곡자로 알려진 자조토가 1998년에 세상을 떠나 저작권이 남아 있음"
+  },
+  {
+   "ko": "피아졸라",
+   "keywords": [
+    "피아졸라",
+    "리베르탱고"
+   ],
+   "composers": [
+    "Piazzolla"
+   ],
+   "reason": "작곡가가 1992년에 세상을 떠나 저작권이 남아 있음"
+  },
+  {
+   "ko": "오르프 카르미나 부라나",
+   "keywords": [
+    "카르미나 부라나"
+   ],
+   "composers": [
+    "Orff"
+   ],
+   "reason": "작곡가가 1982년에 세상을 떠나 저작권이 남아 있음"
+  },
+  {
+   "ko": "로드리고 아랑후에스 협주곡",
+   "keywords": [
+    "아랑후에스"
+   ],
+   "composers": [
+    "Rodrigo"
+   ],
+   "reason": "작곡가가 1999년에 세상을 떠나 저작권이 남아 있음"
+  },
+  {
+   "ko": "프로코피예프",
+   "keywords": [
+    "프로코피예프"
+   ],
+   "composers": [
+    "Prokofiev"
+   ],
+   "reason": "작곡가가 1953년에 세상을 떠나 한국 기준(사후 70년)으로 저작권이 아직 남아 있음"
+  }
+ ]
+}

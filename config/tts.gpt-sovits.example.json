@@ -1,0 +1,21 @@
+{
+  "engine": "http",
+  "timeout_sec": 180,
+  "voices": { "ko": "" },
+  "sample_rate": 44100,
+  "http": {
+    "url": "http://127.0.0.1:9880/tts",
+    "body": {
+      "text": "{text}",
+      "text_lang": "ko",
+      "ref_audio_path": "D:/GPT-SoVITS/ref/내목소리_참조.wav",
+      "prompt_text": "참조 음성에서 실제로 말한 문장을 글자 그대로 여기에 적습니다",
+      "prompt_lang": "ko",
+      "text_split_method": "cut5",
+      "speed_factor": 1.0,
+      "media_type": "wav",
+      "streaming_mode": false
+    },
+    "response": "audio"
+  }
+}

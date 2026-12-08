@@ -1,0 +1,8 @@
+{
+  "type": "object", "required": ["lang", "engine", "scenes"],
+  "properties": {
+    "lang": { "type": "string" }, "engine": { "type": "string" },
+    "scenes": { "type": "array", "items": { "type": "object", "required": ["id", "file", "duration_sec"],
+      "properties": { "id": { "type": "integer" }, "file": { "type": "string" }, "duration_sec": { "type": "number", "exclusiveMinimum": 0 } } } }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "object", "required": ["verdict", "reasons", "checks"],
+  "properties": {
+    "lang": { "type": "string" },
+    "verdict": { "enum": ["pass", "reject"] },
+    "return_to": { "enum": ["topic", "script", "factcheck", "music", "narration", "visuals", "edit"] },
+    "reasons": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "checks": { "type": "object", "additionalProperties": { "type": "boolean" } }
+  },
+  "if": { "properties": { "verdict": { "const": "reject" } } },
+  "then": { "required": ["return_to"] }
+}

@@ -1,0 +1,14 @@
+{
+  "engine": "mock",
+  "timeout_sec": 120,
+  "voices": { "ko": "" },
+  "speed": 1.0,
+  "sample_rate": 44100,
+  "http": {
+    "url": "http://127.0.0.1:8000/tts",
+    "body": { "text": "{text}", "voice": "{voice}" },
+    "response": "audio",
+    "json_field": "audio"
+  },
+  "command": { "cmd": "python my_tts.py --text {textfile} --voice {voice} --out {outfile}" }
+}

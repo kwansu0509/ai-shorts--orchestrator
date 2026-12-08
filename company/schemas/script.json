@@ -1,0 +1,181 @@
+{
+  "type": "object",
+  "required": [
+    "lang",
+    "piece",
+    "audio_mode",
+    "hook",
+    "target_seconds",
+    "scenes",
+    "cta"
+  ],
+  "properties": {
+    "lang": {
+      "type": "string"
+    },
+    "piece": {
+      "type": "object",
+      "required": [
+        "composer",
+        "title",
+        "vocal"
+      ],
+      "properties": {
+        "composer": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "catalog": {
+          "type": "string"
+        },
+        "vocal": {
+          "type": "boolean"
+        }
+      }
+    },
+    "audio_mode": {
+      "enum": [
+        "A",
+        "B"
+      ]
+    },
+    "hook": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_seconds": {
+      "type": "number",
+      "minimum": 15,
+      "maximum": 60
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "narration",
+          "on_screen_text",
+          "music",
+          "visual",
+          "claims",
+          "est_seconds"
+        ],
+        "properties": {
+          "id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "narration": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tts_text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "on_screen_text": {
+            "type": "string"
+          },
+          "music": {
+            "type": "object",
+            "required": [
+              "role"
+            ],
+            "properties": {
+              "role": {
+                "enum": [
+                  "showcase",
+                  "bed",
+                  "none"
+                ]
+              },
+              "source_ref": {
+                "type": "string"
+              },
+              "range": {
+                "type": "object",
+                "required": [
+                  "start_sec",
+                  "end_sec"
+                ],
+                "properties": {
+                  "start_sec": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "end_sec": {
+                    "type": "number",
+                    "minimum": 0
+                  }
+                }
+              },
+              "measures": {
+                "type": "string"
+              },
+              "under_narration": {
+                "type": "boolean"
+              }
+            }
+          },
+          "visual": {
+            "type": "object",
+            "required": [
+              "type",
+              "description"
+            ],
+            "properties": {
+              "type": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              },
+              "image_prompt": {
+                "type": "string"
+              },
+              "motion": {
+                "type": "string"
+              }
+            }
+          },
+          "claims": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "text",
+                "kind"
+              ],
+              "properties": {
+                "text": {
+                  "type": "string"
+                },
+                "kind": {
+                  "enum": [
+                    "fact",
+                    "interpretation"
+                  ]
+                }
+              }
+            }
+          },
+          "est_seconds": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        }
+      }
+    },
+    "cta": {
+      "type": "string"
+    },
+    "ending_id": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

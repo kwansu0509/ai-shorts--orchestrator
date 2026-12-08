@@ -1,0 +1,19 @@
+{
+  "type": "object", "required": ["claims"],
+  "properties": {
+    "lang": { "type": "string" },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["scene_id", "text", "kind", "verdict", "sources"],
+        "properties": {
+          "scene_id": { "type": "integer" }, "text": { "type": "string" },
+          "kind": { "enum": ["fact", "interpretation"] },
+          "verdict": { "enum": ["확인", "부분", "거짓", "확인불가"] },
+          "sources": { "type": "array", "items": { "type": "string" } },
+          "note": { "type": "string" }
+        }
+      }
+    }
+  }
+}

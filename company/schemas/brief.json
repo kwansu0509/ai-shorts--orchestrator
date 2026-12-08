@@ -1,0 +1,132 @@
+{
+  "type": "object",
+  "required": [
+    "lang",
+    "topic",
+    "piece",
+    "angle",
+    "thesis",
+    "target_viewer",
+    "viewer_gain",
+    "hooks",
+    "target_seconds",
+    "audio_mode",
+    "attempts"
+  ],
+  "properties": {
+    "lang": {
+      "type": "string",
+      "minLength": 2
+    },
+    "topic": {
+      "type": "string",
+      "minLength": 1
+    },
+    "piece": {
+      "type": "object",
+      "required": [
+        "composer",
+        "title",
+        "vocal",
+        "vocal_reason"
+      ],
+      "properties": {
+        "composer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "catalog": {
+          "type": "string"
+        },
+        "vocal": {
+          "type": "boolean"
+        },
+        "vocal_reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "thesis": {
+      "type": "object",
+      "required": [
+        "question",
+        "answer"
+      ],
+      "properties": {
+        "question": {
+          "type": "string",
+          "minLength": 5
+        },
+        "answer": {
+          "type": "string",
+          "minLength": 5
+        }
+      }
+    },
+    "angle": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_viewer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "viewer_gain": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hooks": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "target_seconds": {
+      "type": "number",
+      "minimum": 48,
+      "maximum": 60
+    },
+    "audio_mode": {
+      "enum": [
+        "A",
+        "B"
+      ]
+    },
+    "recording_id": {
+      "type": "string"
+    },
+    "score_id": {
+      "type": "string"
+    },
+    "attempts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "piece",
+          "result",
+          "reason"
+        ],
+        "properties": {
+          "piece": {
+            "type": "string"
+          },
+          "result": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

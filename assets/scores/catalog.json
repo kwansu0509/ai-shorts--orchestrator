@@ -1,0 +1,11 @@
+[
+  {
+    "id": "sample-bach-minuet-g",
+    "composer": "Christian Petzold (전통적으로 J. S. Bach)",
+    "title": "Minuet in G major BWV Anh. 114 (mm. 1-8, simplified)",
+    "file": "assets/scores/samples/bach-minuet-g.musicxml",
+    "source_url": "",
+    "license": "Public domain (composition); simplified transcription by project",
+    "vocal": false
+  }
+]

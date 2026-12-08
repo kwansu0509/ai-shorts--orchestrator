@@ -1,0 +1,52 @@
+import { fileURLToPath } from 'node:url';
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { tempRoot } from './helpers.mjs';
+
+const REPO = fileURLToPath(new URL('..', import.meta.url));
+
+test('tool chain: fixture → validated, rendered, awaiting approval (CLIs only)', { timeout: 600000 }, () => {
+  const root = tempRoot();
+  const env = { ...process.env, SHORTS_ROOT: root };
+  const run = (...args) => {
+    const out = execFileSync('node', args, { cwd: REPO, env }).toString().trim().split('\n').pop();
+    const j = JSON.parse(out);
+    assert.equal(j.ok, true, `${args.join(' ')} → ${out}`);
+    return j;
+  };
+  fs.mkdirSync(path.join(root, 'config'), { recursive: true });
+  for (const f of ['tts.json', 'imagegen.json', 'upload.json']) fs.copyFileSync(path.join(REPO, 'config', f), path.join(root, 'config', f));
+  const id = '20261122-0000-bach-minuet';
+  const dir = path.join(root, 'projects', id);
+  fs.cpSync(path.join(REPO, 'tests/fixtures/sample-project'), dir, { recursive: true });
+  const q = run('tools/queue.mjs', 'create', '바흐 미뉴에트 G장조');
+  run('tools/status.mjs', 'init', id, '--run', q.run_id, '--topic', '바흐 미뉴에트 G장조');
+  run('tools/queue.mjs', 'mark', q.run_id, '0', 'in_progress', '--project', id);
+  for (const a of ['brief', 'script', 'factcheck', 'script_final']) run('tools/validate.mjs', id, a);
+  const xml = path.join(REPO, 'assets/scores/samples/bach-minuet-g.musicxml');
+  run('tools/score-render.mjs', xml, '--measures', '1-4', '--out-dir', path.join(dir, '04_audio/score'));
+  const syn = run('tools/synth.mjs', path.join(dir, '04_audio/score/score.mid'), path.join(dir, '04_audio/minuet.wav'));
+  assert.equal(syn.engine, 'builtin');
+  run('tools/validate.mjs', id, 'music');
+  run('tools/tts.mjs', id);
+  run('tools/validate.mjs', id, 'narration');
+  run('tools/score-render.mjs', xml, '--measures', '1-4', '--out-dir', path.join(dir, '06_scores'));
+  run('tools/imagegen.mjs', id);
+  run('tools/validate.mjs', id, 'visuals');
+  const ed = run('tools/edit.mjs', id);
+  assert.ok(ed.duration_sec <= 60);
+  const r = run('tools/render.mjs', id);
+  assert.equal(r.width, 1080);
+  assert.equal(r.height, 1920);
+  run('tools/validate.mjs', id, 'review');
+  run('tools/history.mjs', 'add', id);
+  run('tools/validate.mjs', id, 'metadata');
+  for (const s of ['topic', 'script', 'factcheck', 'music', 'narration', 'visuals', 'edit', 'review', 'upload']) run('tools/status.mjs', 'set', id, s, 'done');
+  const st = run('tools/status.mjs', 'project', id, 'awaiting_approval');
+  assert.equal(st.status.project_state, 'awaiting_approval');
+  run('tools/queue.mjs', 'mark', q.run_id, '0', 'done', '--project', id);
+  assert.equal(run('tools/queue.mjs', 'next', q.run_id).next, null);
+});

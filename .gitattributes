@@ -1,0 +1,12 @@
+# 윈도우에서 받아도 줄바꿈을 LF로 유지 (직원 파일 머리말·JSON·스크립트가 깨지지 않게)
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.wav binary
+*.mp4 binary
+*.mid binary
+*.ogg binary
+*.flac binary
+*.sf2 binary
+*.cmd text eol=crlf
+*.bat text eol=crlf

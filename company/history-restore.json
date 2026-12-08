@@ -1,0 +1,25 @@
+{
+  "note": "예시 데이터입니다. 실제 채널의 업로드 목록이 아니라, 이력 복구 도구('node tools/history.mjs restore')가 읽는 입력 형식을 보여 주기 위한 예시 2건입니다. 실제로 쓰려면 이 목록을 자기 채널의 업로드 순서대로 바꾸세요. angle은 제작 때 쓴 주제 문구, layout_variant·장면 구성·URL은 모르면 비워 두고, ko에는 영상 제목에서 찾을 열쇳말을 적습니다. 여러 번 실행해도 한 번만 들어갑니다.",
+  "videos": [
+    {
+      "slug": "beethoven-fur-elise",
+      "composer": "Ludwig van Beethoven",
+      "title": "Für Elise",
+      "angle": "한 손으로만 쳐도 되는 부분이 있다?",
+      "template_version": null,
+      "ko": [
+        "엘리제"
+      ]
+    },
+    {
+      "slug": "mozart-rondo-alla-turca",
+      "composer": "Wolfgang Amadeus Mozart",
+      "title": "Rondo alla Turca",
+      "angle": "왜 하필 '터키' 행진곡일까",
+      "template_version": "v2-hook",
+      "ko": [
+        "터키 행진곡"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "type": "object",
+  "required": [
+    "id",
+    "composer",
+    "title",
+    "performer",
+    "source",
+    "page_url",
+    "license",
+    "credit_text",
+    "vocal",
+    "file",
+    "duration_sec",
+    "auto_collected"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "composer": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "performer": {
+      "type": "string"
+    },
+    "source": {
+      "enum": [
+        "user",
+        "commons"
+      ]
+    },
+    "page_url": {
+      "type": "string"
+    },
+    "license": {
+      "type": "string"
+    },
+    "license_url": {
+      "type": "string"
+    },
+    "credit_text": {
+      "type": "string"
+    },
+    "vocal": {
+      "type": "boolean"
+    },
+    "file": {
+      "type": "string"
+    },
+    "duration_sec": {
+      "type": "number"
+    },
+    "auto_collected": {
+      "type": "boolean"
+    },
+    "fetched_at": {
+      "type": "string"
+    },
+    "review": {
+      "enum": [
+        "pending",
+        "approved",
+        "rejected"
+      ]
+    },
+    "review_note": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "performer_checked": {
+      "type": "boolean"
+    }
+  }
+}

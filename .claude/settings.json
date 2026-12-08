@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node tools/*)",
+      "WebSearch",
+      "WebFetch",
+      "Edit(projects/**)",
+      "Write(projects/**)",
+      "Edit(queue/**)",
+      "Write(queue/**)"
+    ],
+    "deny": [
+      "Bash(node tools/auth-instagram.mjs*)",
+      "Bash(node ./tools/auth-instagram.mjs*)",
+      "Bash(node tools/auth-youtube.mjs*)",
+      "Bash(node ./tools/auth-youtube.mjs*)",
+      "Bash(node tools/upload-instagram.mjs*)",
+      "Bash(node ./tools/upload-instagram.mjs*)",
+      "Bash(node tools/upload-youtube.mjs*)",
+      "Bash(node ./tools/upload-youtube.mjs*)",
+      "Bash(node tools/upload.mjs*)",
+      "Bash(node ./tools/upload.mjs*)",
+      "Bash(npm run auth:youtube*)",
+      "Bash(node tools/metrics.mjs fetch*)",
+      "Bash(node ./tools/metrics.mjs fetch*)"
+    ]
+  }
+}

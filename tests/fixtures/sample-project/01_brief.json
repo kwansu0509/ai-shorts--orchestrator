@@ -1,0 +1,33 @@
+{
+  "lang": "ko",
+  "topic": "바흐 미뉴에트 G장조",
+  "piece": {
+    "composer": "Christian Petzold (전통적으로 J. S. Bach 작품으로 알려짐)",
+    "title": "Minuet in G major",
+    "catalog": "BWV Anh. 114",
+    "vocal": false,
+    "vocal_reason": "건반 독주곡으로 사람 목소리가 없음"
+  },
+  "angle": "모두가 바흐 곡으로 아는 미뉴에트, 사실 다른 사람이 썼다",
+  "target_viewer": "피아노 학원에서 이 곡을 쳐 본 20~40대",
+  "viewer_gain": "익숙한 곡의 숨은 작곡가 이야기",
+  "hooks": [
+    "이 곡, 바흐가 안 썼습니다",
+    "피아노 학원 단골곡의 진짜 주인",
+    "50년 동안 이름이 틀렸던 곡"
+  ],
+  "target_seconds": 55,
+  "audio_mode": "B",
+  "score_id": "sample-bach-minuet-g",
+  "attempts": [
+    {
+      "piece": "Minuet in G major BWV Anh. 114",
+      "result": "selected",
+      "reason": "녹음 없음 → 악보 합성(B) 사용"
+    }
+  ],
+  "thesis": {
+    "question": "피아노 학원 단골곡 미뉴에트 G장조, 정말 바흐가 썼을까?",
+    "answer": "아니다. 지금은 크리스티안 페촐트의 곡으로 본다."
+  }
+}

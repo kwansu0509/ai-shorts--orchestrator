@@ -1,0 +1,19 @@
+{
+  "lang": "ko",
+  "verdict": "pass",
+  "reasons": [
+    "모든 점검 통과"
+  ],
+  "checks": {
+    "render_ok": true,
+    "duration_ok": true,
+    "captions_match": true,
+    "facts_applied": true,
+    "licenses_recorded": true,
+    "no_vocal_synth": true,
+    "images_ok": true,
+    "originality_ok": true,
+    "guide_ok": true,
+    "single_focus": true
+  }
+}

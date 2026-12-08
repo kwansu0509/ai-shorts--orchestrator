@@ -1,0 +1,21 @@
+node_modules/
+projects/
+queue/
+assets/recordings/auto/
+config/youtube-*.json
+.superpowers/
+out/
+*.tmp
+
+# 내 목소리 녹음(개인 정보) — GitHub에 올리지 않음
+voice/
+
+# 개인 경로 설정(Qwen3 실행 파일용)
+config/qwen3.local.bat
+config/instagram-token.json
+
+# 개인 설정(Qwen3 TTS·Codex 그림·업로드) — git pull이 덮어쓰지 않게
+config/*.local.json
+
+# 내 PC에서 추가한 곡 목록 — git pull과 부딪히지 않게 저장소 밖 취급
+channel/wishlist-extra.json

@@ -1,0 +1,61 @@
+{
+  "lang": "ko",
+  "palette": {
+    "bg": "#14121f",
+    "fg": "#f4efe6",
+    "accent": "#e3b04b"
+  },
+  "layout_variant": "A",
+  "scenes": [
+    {
+      "id": 1,
+      "type": "hook",
+      "props": {
+        "lines": [
+          "이 곡,",
+          "바흐가 안 썼습니다"
+        ],
+        "background": "staff"
+      }
+    },
+    {
+      "id": 2,
+      "type": "score-highlight",
+      "props": {
+        "highlight": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "timemap": "06_scores/timemap.json"
+      },
+      "score_svg": "06_scores/score.svg"
+    },
+    {
+      "id": 3,
+      "type": "timeline",
+      "props": {
+        "events": [
+          {
+            "year": "1725",
+            "label": "안나 막달레나 노트에 수록"
+          },
+          {
+            "year": "1970년대",
+            "label": "페촐트 작품으로 확인"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "type": "ai-image",
+      "props": {
+        "prompt": "18th-century home interior, harpsichord with an open handwritten music notebook, warm candlelight, illustrated storybook style, no people",
+        "caption": "다음 반전도 기대해 주세요"
+      }
+    }
+  ],
+  "component_requests": []
+}

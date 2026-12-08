@@ -1,0 +1,6 @@
+{
+  "engine": "mock",
+  "codex_bin": "codex",
+  "codex_extra_args": ["--sandbox", "workspace-write"],
+  "timeout_sec": 300
+}

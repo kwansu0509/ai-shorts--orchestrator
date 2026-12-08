@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>쇼츠 컴퍼니</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">♪</span> 쇼츠 컴퍼니 <small>클래식 해설 채널 제작실</small> <span id="version" class="version" title="회사 버전(마지막 업데이트 날짜 · 커밋 번호)"></span></div>
+  <nav class="tabs">
+    <button data-view="project" class="tab on">프로젝트</button>
+    <button data-view="videos" class="tab">완성 영상</button>
+    <button data-view="metrics" class="tab">성과</button>
+    <button data-view="topics" class="tab">다음 곡 후보</button>
+    <button data-view="library" class="tab">음원 라이브러리</button>
+    <button data-view="characters" class="tab">캐릭터 후보</button>
+  </nav>
+  <div id="runbar" class="runbar"></div>
+</header>
+<div class="layout">
+  <aside class="side">
+    <h2>프로젝트</h2>
+    <ul id="projects" class="projects"></ul>
+    <h2>폐기된 곡</h2>
+    <ul id="discarded" class="discarded"></ul>
+  </aside>
+  <main id="main" class="main">
+    <p class="empty">왼쪽에서 프로젝트를 고르세요. Claude Code에서 <code>/shorts 주제</code>로 제작을 시작하면 여기에 실시간으로 나타납니다.</p>
+  </main>
+</div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "lang": "ko",
+  "mode": "B",
+  "segments": [
+    { "scene_id": 1, "source_ref": "sample-bach-minuet-g", "file": "04_audio/minuet.wav", "start_sec": 0, "end_sec": 6, "role": "bed" },
+    { "scene_id": 2, "source_ref": "sample-bach-minuet-g", "file": "04_audio/minuet.wav", "start_sec": 0, "end_sec": 6, "role": "showcase" }
+  ],
+  "credits": ["Minuet in G major, BWV Anh. 114 (Christian Petzold) — 퍼블릭 도메인 작곡, 프로젝트 자체 채보·합성"],
+  "content_id_risk": "낮음: 자체 합성음",
+  "auto_collected": false
+}

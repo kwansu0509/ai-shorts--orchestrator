@@ -1,0 +1,29 @@
+{
+  "name": "shorts-company",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "클래식 음악 쇼츠를 만드는 Claude Code 에이전트 회사",
+  "scripts": {
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs",
+    "dashboard": "node dashboard/server.mjs",
+    "auth:youtube": "node tools/auth-youtube.mjs"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "@fontsource/noto-sans-kr": "^5.3.1",
+    "@remotion/bundler": "^4.0.545",
+    "@remotion/cli": "^4.0.545",
+    "@remotion/media": "^4.0.545",
+    "@remotion/renderer": "^4.0.545",
+    "@tonejs/midi": "^2.0.28",
+    "ajv": "^8.20.0",
+    "googleapis": "^190.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.545",
+    "verovio": "^6.4.1"
+  }
+}

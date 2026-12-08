@@ -1,0 +1,8 @@
+{
+  "lang": "ko",
+  "claims": [
+    { "scene_id": 1, "text": "미뉴에트 G장조는 바흐가 작곡하지 않았다", "kind": "fact", "verdict": "확인", "sources": ["https://en.wikipedia.org/wiki/Minuet_in_G_major_and_G_minor"], "note": "현재 학계는 크리스티안 페촐트 작품으로 본다" },
+    { "scene_id": 3, "text": "1725년 안나 막달레나 바흐 음악 노트에 수록", "kind": "fact", "verdict": "확인", "sources": ["https://en.wikipedia.org/wiki/Notebooks_for_Anna_Magdalena_Bach"], "note": "" },
+    { "scene_id": 3, "text": "1970년대에 페촐트 작품으로 확인", "kind": "fact", "verdict": "확인", "sources": ["https://en.wikipedia.org/wiki/Minuet_in_G_major_and_G_minor"], "note": "" }
+  ]
+}

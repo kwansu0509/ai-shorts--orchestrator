@@ -1,0 +1,8 @@
+{
+  "engine": "whisper",
+  "python": "~/miniconda3/envs/whisper/python.exe",
+  "model": "large-v3",
+  "device": "auto",
+  "cpu_model": "small",
+  "timeout_sec": 900
+}

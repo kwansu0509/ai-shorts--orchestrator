@@ -1,0 +1,109 @@
+{
+  "lang": "ko",
+  "piece": {
+    "composer": "Christian Petzold",
+    "title": "Minuet in G major",
+    "catalog": "BWV Anh. 114",
+    "vocal": false
+  },
+  "audio_mode": "B",
+  "hook": "이 곡, 바흐가 안 썼습니다",
+  "target_seconds": 30,
+  "scenes": [
+    {
+      "id": 1,
+      "narration": "피아노 학원에서 한 번쯤 쳐 본 이 곡, 사실 바흐가 쓴 곡이 아닙니다.",
+      "on_screen_text": "이 곡, 바흐가 안 썼습니다",
+      "music": {
+        "role": "bed",
+        "source_ref": "sample-bach-minuet-g",
+        "range": {
+          "start_sec": 0,
+          "end_sec": 6
+        },
+        "measures": "1-4",
+        "under_narration": true
+      },
+      "visual": {
+        "type": "hook",
+        "description": "바로크 시대 촛불 아래 악보 배경 위에 큰 훅 문구",
+        "image_prompt": "baroque harpsichord with sheet music by candlelight, warm, painterly",
+        "motion": "배경 천천히 확대"
+      },
+      "claims": [
+        {
+          "text": "미뉴에트 G장조는 바흐가 작곡하지 않았다",
+          "kind": "fact"
+        }
+      ],
+      "est_seconds": 5,
+      "tts_text": "피아노 학원에서 한 번쯤 쳐 본 이 곡, 사실 바흐가 쓴 곡이 아닙니다."
+    },
+    {
+      "id": 2,
+      "narration": "먼저 첫 네 마디를 들어 볼게요.",
+      "on_screen_text": "첫 네 마디",
+      "music": {
+        "role": "showcase",
+        "source_ref": "sample-bach-minuet-g",
+        "range": {
+          "start_sec": 0,
+          "end_sec": 6
+        },
+        "measures": "1-4",
+        "under_narration": false
+      },
+      "visual": {
+        "type": "score-highlight",
+        "description": "악보 1~4마디, 연주되는 마디 강조",
+        "motion": "마디 하이라이트 이동"
+      },
+      "claims": [],
+      "est_seconds": 7,
+      "tts_text": "먼저 첫 네 마디를 들어 볼게요."
+    },
+    {
+      "id": 3,
+      "narration": "이 곡은 1725년 안나 막달레나 바흐의 음악 노트에 실렸고, 1970년대에 크리스티안 페촐트의 작품으로 밝혀졌습니다.",
+      "on_screen_text": "1725 → 1970년대",
+      "music": {
+        "role": "none"
+      },
+      "visual": {
+        "type": "timeline",
+        "description": "1725 노트 수록, 1970년대 작곡가 확인",
+        "motion": "왼쪽에서 오른쪽으로 점 연결"
+      },
+      "claims": [
+        {
+          "text": "1725년 안나 막달레나 바흐 음악 노트에 수록",
+          "kind": "fact"
+        },
+        {
+          "text": "1970년대에 페촐트 작품으로 확인",
+          "kind": "fact"
+        }
+      ],
+      "est_seconds": 8,
+      "tts_text": "이 곡은 천칠백이십오 년 안나 막달레나 바흐의 음악 노트에 실렸고, 천구백칠십 년대에 크리스티안 페촐트의 작품으로 밝혀졌습니다."
+    },
+    {
+      "id": 4,
+      "narration": "익숙한 곡에도 이런 반전이 숨어 있죠. 다음 곡도 기대해 주세요.",
+      "on_screen_text": "다음 반전도 기대해 주세요",
+      "music": {
+        "role": "none"
+      },
+      "visual": {
+        "type": "ai-image",
+        "description": "18세기 가정집의 하프시코드와 악보 노트 일러스트",
+        "image_prompt": "18th-century home interior, harpsichord with an open handwritten music notebook, warm candlelight, illustrated storybook style, no people",
+        "motion": "천천히 확대"
+      },
+      "claims": [],
+      "est_seconds": 5,
+      "tts_text": "익숙한 곡에도 이런 반전이 숨어 있죠. 다음 곡도 기대해 주세요."
+    }
+  ],
+  "cta": "다음 반전도 기대해 주세요"
+}

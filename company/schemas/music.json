@@ -1,0 +1,102 @@
+{
+  "type": "object",
+  "required": [
+    "mode",
+    "segments",
+    "credits",
+    "content_id_risk",
+    "auto_collected"
+  ],
+  "properties": {
+    "lang": {
+      "type": "string"
+    },
+    "mode": {
+      "enum": [
+        "A",
+        "B",
+        "none"
+      ]
+    },
+    "segments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "scene_id",
+          "source_ref",
+          "file",
+          "start_sec",
+          "end_sec",
+          "role"
+        ],
+        "properties": {
+          "scene_id": {
+            "type": "integer"
+          },
+          "source_ref": {
+            "type": "string"
+          },
+          "file": {
+            "type": "string"
+          },
+          "start_sec": {
+            "type": "number",
+            "minimum": 0
+          },
+          "end_sec": {
+            "type": "number",
+            "minimum": 0
+          },
+          "role": {
+            "enum": [
+              "showcase",
+              "bed"
+            ]
+          }
+        }
+      }
+    },
+    "credits": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "content_id_risk": {
+      "type": "string"
+    },
+    "auto_collected": {
+      "type": "boolean"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "bed": {
+      "type": "object",
+      "required": [
+        "file",
+        "duration_sec"
+      ],
+      "properties": {
+        "file": {
+          "type": "string"
+        },
+        "source_ref": {
+          "type": "string"
+        },
+        "start_sec": {
+          "type": "number",
+          "minimum": 0
+        },
+        "duration_sec": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "looped": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

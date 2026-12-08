@@ -1,0 +1,85 @@
+{
+  "type": "object",
+  "required": [
+    "palette",
+    "layout_variant",
+    "scenes",
+    "component_requests"
+  ],
+  "properties": {
+    "lang": {
+      "type": "string"
+    },
+    "palette": {
+      "type": "object",
+      "required": [
+        "bg",
+        "fg",
+        "accent"
+      ],
+      "properties": {
+        "bg": {
+          "type": "string"
+        },
+        "fg": {
+          "type": "string"
+        },
+        "accent": {
+          "type": "string"
+        }
+      }
+    },
+    "layout_variant": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "type",
+          "props"
+        ],
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "type": {
+            "type": "string"
+          },
+          "props": {
+            "type": "object"
+          },
+          "image_file": {
+            "type": "string"
+          },
+          "score_svg": {
+            "type": "string"
+          },
+          "character_pose": {
+            "enum": [
+              "explain",
+              "point",
+              "surprised",
+              "think",
+              "happy",
+              "none"
+            ]
+          }
+        }
+      }
+    },
+    "component_requests": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
